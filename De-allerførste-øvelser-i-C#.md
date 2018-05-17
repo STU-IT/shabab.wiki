@@ -19,6 +19,10 @@ Her er det [øvelserne fra kapitel 1](https://www.introprogramming.info/english-
 
 9.    Write a program that prints the square root of 12345.
 
+### for nørder/stræbere/rutinerede
+
+Opgave 10 og 11 behøver du kun at løse hvis du har arbejdet med C# før. Eller hvis du har et godt kendskab til et andet programmeringssprog, og kan finde vejledning i manualer, bøger og på internettet.
+
 10.   Write a program that prints the first 100 members of the sequence 2, -3, 4, -5, 6, -7, 8.
 
 11.   Write a program that reads your age from the console and prints your age after 10 years.  
