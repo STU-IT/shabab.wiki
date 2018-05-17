@@ -3,4 +3,4 @@
 Her hygger vi med fitness orienteret programmeringsstræning.
 
 ## Øvelsessamlinger
-* de allerførste øvelser i C#
+* [[de allerførste øvelser i C#]]
