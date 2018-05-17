@@ -21,5 +21,5 @@ Her er det [øvelserne fra kapitel 1](https://www.introprogramming.info/english-
 
 10.   Write a program that prints the first 100 members of the sequence 2, -3, 4, -5, 6, -7, 8.
 
-11.   Write a program that reads your age from the console and prints your age after 10 years.
+11.   Write a program that reads your age from the console and prints your age after 10 years.  
   På dansk må den gerne skrive `Om 10 år er du xx år gammel`, hvor xx er din alder om 10 år.
