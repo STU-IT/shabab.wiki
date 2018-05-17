@@ -1,7 +1,8 @@
 Her er et par start-op opgaver i C#. 
-De er hentet fra bogen (https://www.introprogramming.info/english-intro-csharp-book/)[Fundamentals of Computer Programming with C#] (bogen kan læses online eller downloades som pdf. Det vist endda muligt at købe den trykt.)
 
-Her er det (https://www.introprogramming.info/english-intro-csharp-book/read-online/chapter-1-introduction-to-programming/#_Toc362296382)[øvelserne fra kapitel 1].
+De er hentet fra bogen [Fundamentals of Computer Programming with C#](https://www.introprogramming.info/english-intro-csharp-book/) (bogen kan læses online eller downloades som pdf. Det vist endda muligt at købe den trykt.)
+
+Her er det [øvelserne fra kapitel 1](https://www.introprogramming.info/english-intro-csharp-book/read-online/chapter-1-introduction-to-programming/#_Toc362296382).
 
 
 2.    Find the description of the System.Console class in the standard .NET API documentation (MSDN Library).
