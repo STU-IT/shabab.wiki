@@ -4,6 +4,7 @@ De er hentet fra bogen [Fundamentals of Computer Programming with C#](https://ww
 
 Her er det [øvelserne fra kapitel 1](https://www.introprogramming.info/english-intro-csharp-book/read-online/chapter-1-introduction-to-programming/#_Toc362296382).
 
+Jeg har lagt et skabelon-projekt på github, som du kan download, og skrive i: <https://github.com/TechnicalEducationCopenhagen/CS_HelloWorldPlus>
 
 2.    Find the description of the System.Console class in the standard .NET API documentation (MSDN Library).
 3.    Find the description of the System.Console.WriteLine() method and its different possible parameters in the MSDN Library.
